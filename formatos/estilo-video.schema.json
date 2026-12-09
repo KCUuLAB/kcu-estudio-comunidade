@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/KCUuLAB/kcu-estudio-comunidade/formatos/estilo-video.schema.json",
+  "title": "Receita de estilo de vídeo do KCU Estúdio",
+  "description": "Um estilo é só texto: diz ao Estúdio que aspeto o vídeo deve ter. Não tem código, links nem ficheiros.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "nome", "desc", "receita", "autor", "licenca"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "minLength": 3, "maxLength": 40,
+           "description": "Igual ao nome do ficheiro, sem .json. Só letras minúsculas, números e hífens."},
+    "nome": {"type": "string", "minLength": 3, "maxLength": 40, "description": "Nome curto, em português."},
+    "nome_en": {"type": "string", "maxLength": 60, "description": "Nome em inglês (opcional)."},
+    "desc": {"type": "string", "minLength": 10, "maxLength": 160, "description": "Uma frase que diz como fica o vídeo."},
+    "receita": {"type": "string", "minLength": 80, "maxLength": 1200,
+                "description": "A descrição do estilo: formas, cores, letras, movimento, luz. Em português ou inglês."},
+    "paleta": {"type": "array", "maxItems": 6, "items": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"}},
+    "autor": {"type": "string", "pattern": "^@?[A-Za-z0-9-]{1,39}$", "description": "O teu nome de utilizador no GitHub."},
+    "licenca": {"const": "MIT", "description": "Os estilos desta comunidade são MIT: qualquer pessoa os pode usar, também o KCU Estúdio, mantendo o crédito."}
+  }
+}
