@@ -1,0 +1,49 @@
+name: Novo estilo de vídeo
+description: Propõe uma receita de estilo para o KCU Estúdio (só texto)
+title: "[Estilo] "
+labels: ["estilo", "em-analise"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Um estilo é **só texto**: descreve formas, cores, letras, movimento e luz. Nada de links, código ou nomes de marcas.
+        Lê o [CONTRIBUTING.md](https://github.com/KCUuLAB/kcu-estudio-comunidade/blob/main/CONTRIBUTING.md) antes de enviar.
+  - type: input
+    id: nome
+    attributes:
+      label: Nome do estilo
+      description: Curto, em português (3 a 40 caracteres)
+      placeholder: Recorte de papel
+    validations:
+      required: true
+  - type: input
+    id: desc
+    attributes:
+      label: Como fica o vídeo, numa frase
+      description: 10 a 160 caracteres
+      placeholder: Camadas de papel colorido recortado, com sombras suaves entre elas.
+    validations:
+      required: true
+  - type: textarea
+    id: receita
+    attributes:
+      label: Receita
+      description: "Descreve o estilo (80 a 1200 caracteres). Português ou inglês."
+      placeholder: "Style: layered paper cut-out. Every shape is a flat piece of matte coloured paper..."
+    validations:
+      required: true
+  - type: input
+    id: paleta
+    attributes:
+      label: Paleta (opcional)
+      description: Até 6 cores no formato #rrggbb, separadas por vírgulas
+      placeholder: "#f4e9d8, #e8b4a0, #c96f53"
+  - type: checkboxes
+    id: direitos
+    attributes:
+      label: Direitos
+      options:
+        - label: Escrevi este texto eu próprio e não o copiei de lado nenhum.
+          required: true
+        - label: Aceito publicar este estilo sob a licença MIT (qualquer pessoa o pode usar, incluindo o KCU Estúdio nas versões pagas, com crédito ao meu nome de utilizador) e assino o Developer Certificate of Origin 1.1.
+          required: true

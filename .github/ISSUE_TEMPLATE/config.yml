@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Dúvidas e conversa
+    url: https://discord.gg/PB48nVT9Ze
+    about: Pergunta no Discord do KCU Estúdio.
+  - name: Ideias para o KCU Estúdio
+    url: https://github.com/orgs/KCUuLAB/discussions/categories/ideas
+    about: Ideias que não são estilos vão para as Discussões.
