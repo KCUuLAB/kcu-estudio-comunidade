@@ -36,6 +36,8 @@ O KCU Estúdio faz vídeos com IA. Cada vídeo segue um **estilo**: uma receita 
 
 Aqui podes **escrever estilos novos**. Os melhores entram no KCU Estúdio, com o teu nome nos créditos.
 
+Os estilos aceites aparecem no Estúdio em **Dark › Estilos**, marcados «Comunidade» e com o teu nome. Antes de entrar, o Estúdio volta a verificar cada um.
+
 <div align="right">
 
 [![][voltar]](#readme-top)
