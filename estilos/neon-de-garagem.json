@@ -1,0 +1,10 @@
+{
+  "id": "neon-de-garagem",
+  "nome": "Neon de garagem",
+  "nome_en": "Garage neon",
+  "desc": "Oficina escura à noite, tubos de néon a desenhar as palavras e reflexos no chão molhado.",
+  "receita": "Style: night garage with neon. Dark concrete room, wet floor that mirrors the lights. Key words appear as hand-bent neon tubes that flicker on one letter at a time, with a soft buzz glow. Colours: magenta and cyan neon against near-black, small warm work lamp as the only other light. Slow dolly moves, light haze in the air, no lens flares.",
+  "paleta": ["#0d0d12", "#ff2e88", "#20e3ff", "#ffb347"],
+  "autor": "KCUuLAB",
+  "licenca": "MIT"
+}

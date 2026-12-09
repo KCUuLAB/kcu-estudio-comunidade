@@ -1,0 +1,10 @@
+{
+  "id": "recorte-de-papel",
+  "nome": "Recorte de papel",
+  "nome_en": "Paper cut-out",
+  "desc": "Camadas de papel colorido recortado, com sombras suaves entre elas, como um teatro de papel.",
+  "receita": "Style: layered paper cut-out. Every shape is a flat piece of matte coloured paper with slightly rough edges, stacked in 3 to 5 layers with soft drop shadows between them. Camera moves slowly so the layers separate with gentle parallax. Palette of warm pastels with one strong accent colour. Text is cut from paper too, never glowing. No gradients, no gloss, no photo textures.",
+  "paleta": ["#f4e9d8", "#e8b4a0", "#c96f53", "#6a8caf", "#2f3e46"],
+  "autor": "KCUuLAB",
+  "licenca": "MIT"
+}
